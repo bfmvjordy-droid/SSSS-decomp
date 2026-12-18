@@ -1,0 +1,2 @@
+SSSS.exe_decomp/decompile-index.json filter=lfs diff=lfs merge=lfs -text
+SSSS.exe_decomp/decompile-journal.jsonl filter=lfs diff=lfs merge=lfs -text

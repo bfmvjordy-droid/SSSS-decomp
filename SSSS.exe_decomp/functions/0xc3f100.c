@@ -1,0 +1,62 @@
+// rea decompile_all
+// name: FUN_00c3f100
+// address: 0xc3f100
+// body: available
+// range: 0xc3f100-0xc3f195 inclusive
+// range: 0xc3f1a0-0xc3f1b8 inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5966b7b8345282f8d1c8b18a4377e23f7043d09cc08b9d09df88bfed05e99068
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+void FUN_00c3f100(int param_1,undefined4 *param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
+  undefined4 *puVar8;
+  
+  iVar5 = param_1;
+  iVar3 = *(int *)(param_1 + 0x284);
+  uVar4 = *(undefined4 *)(param_1 + 0x284);
+  piVar2 = (int *)(param_1 + 0x280);
+  iVar1 = iVar3 + 0x10;
+  uVar6 = *(uint *)(param_1 + 0x288) & 0x3fffffff;
+  if ((int)uVar6 < iVar1) {
+    iVar7 = uVar6 * 2;
+    if (iVar7 <= iVar1) {
+      iVar7 = iVar1;
+    }
+    FUN_009afb80(&param_1,&PTR_vftable_01b05524,piVar2,iVar7,1);
+  }
+  *(int *)(iVar5 + 0x284) = *(int *)(iVar5 + 0x284) + 0x10;
+  puVar8 = (undefined4 *)(*piVar2 + iVar3);
+  if (param_3 != 0xb) {
+    *(undefined4 *)(iVar5 + 0x208 + param_3 * 4) = uVar4;
+  }
+  *puVar8 = *param_2;
+  puVar8[1] = param_2[1];
+  puVar8[2] = param_2[2];
+  puVar8[3] = param_2[3];
+  if ((param_4 != 0x13) && (uVar6 = (uint)*(byte *)((int)param_2 + 5), uVar6 != 0)) {
+    puVar8 = (undefined4 *)(iVar5 + 0x234 + param_4 * 4);
+    do {
+      *puVar8 = *(undefined4 *)(iVar5 + 0x204);
+      *(int *)(iVar5 + 0x204) = *(int *)(iVar5 + 0x204) + 1;
+      puVar8 = puVar8 + 1;
+      uVar6 = uVar6 - 1;
+    } while (uVar6 != 0);
+  }
+  return;
+}
+

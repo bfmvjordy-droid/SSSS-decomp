@@ -1,0 +1,38 @@
+Follow these instructions.
+
+Whats this: in case you are wondering wtf is this. This is patcher that makes SSSS be able to use files outside .cpk (e.g, in your filesystem), to avoid the need of rebuilding .cpk files.
+You create a folder called resource in the directory where SSSS is installed and forget that CPK Rebuilder ever existed.
+Let's call these files "loose files". These loose files will have priority over the ones in the cpks, so if a file exists in both, it will be retrieved from your file system.
+If it only exists in the cpk, it will be retrieved from cpk, if it only exists in file system, it will be retrieved from file system.
+
+Requeriments: *****this patch requires the SSSS version that was updated around December 7, 2015, which at the time of writing this, it is the latest version.
+It will likely crash on the prior version or future versions (for future versions of SSSS.exe, if there are ever ones, I will keep the file updated).
+
+The .dll requires Windows Vista or higher, it won't work in Windows XP.
+
+Instructions:
+
+- Go to the directory where you have installed Soldiers' Soul (on default installations, it is C:\Program Files (x86)\Steam\steamapps\common\SSSS )
+
+- Rename the steam_api.dll that exists THERE as steam_api_real.dll. This is not optional, the naming is not optional: it must be named like that.
+Copy the steam_api.dll HERE (here as in this directory where this .txt is) to C:\Program Files (x86)\Steam\steamapps\common\SSSS
+
+You can ignore the "source code" folder, it is only for developers.
+
+Usage:
+
+Just create a folder called "resource" in SSSS directory and put your stuff there.
+
+For example, for the music replacer you would just copy the sound folder inside resource, so that paths become like:
+
+SSSS\resource\sound\BGM.awb
+SSSS\resource\sound\BGM.acm
+SSSS\resource\sound\GALA5_BGM_EVE0.acb
+... etc
+
+A Hilda replacer would go:
+SSSS\resource\chara\HLD\[hilda files here]
+
+Well, you get the point.
+
+

@@ -1,0 +1,236 @@
+// rea decompile_all
+// name: FUN_00951560
+// address: 0x951560
+// body: available
+// range: 0x951560-0x951615 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5966b7b8345282f8d1c8b18a4377e23f7043d09cc08b9d09df88bfed05e99068
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+void FUN_00951560(undefined4 *param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  short sVar3;
+  short sVar4;
+  short sVar5;
+  short sVar6;
+  short sVar7;
+  short sVar8;
+  short sVar9;
+  short sVar10;
+  short sVar11;
+  short sVar12;
+  short sVar13;
+  short sVar14;
+  short sVar15;
+  short sVar16;
+  short sVar17;
+  short sVar18;
+  short sVar19;
+  short sVar20;
+  short sVar21;
+  short sVar22;
+  short sVar23;
+  short sVar24;
+  short sVar25;
+  short sVar26;
+  short sVar27;
+  short sVar28;
+  short sVar29;
+  short sVar30;
+  short sVar31;
+  short sVar32;
+  short sVar33;
+  short sVar34;
+  short sVar35;
+  short sVar36;
+  short sVar37;
+  short sVar38;
+  short sVar39;
+  short sVar40;
+  short sVar41;
+  short sVar42;
+  short sVar43;
+  short sVar44;
+  short sVar45;
+  short sVar46;
+  short sVar47;
+  short sVar48;
+  short sVar49;
+  short sVar50;
+  short sVar51;
+  short sVar52;
+  short sVar53;
+  short sVar54;
+  short sVar55;
+  short sVar56;
+  short sVar57;
+  short sVar58;
+  short sVar59;
+  short sVar60;
+  short sVar61;
+  short sVar62;
+  short sVar63;
+  short sVar64;
+  short sVar65;
+  short sVar66;
+  int *piVar67;
+  short *psVar68;
+  int iVar69;
+  char *pcVar70;
+  
+  psVar68 = (short *)*param_1;
+  piVar67 = param_1 + 2;
+  do {
+    iVar2 = *piVar67;
+    pcVar70 = (char *)piVar67[-1];
+    iVar69 = iVar2 * 2;
+    sVar3 = *psVar68;
+    sVar4 = psVar68[1];
+    sVar5 = psVar68[2];
+    sVar6 = psVar68[3];
+    sVar7 = psVar68[4];
+    sVar8 = psVar68[5];
+    sVar9 = psVar68[6];
+    sVar10 = psVar68[7];
+    sVar11 = psVar68[8];
+    sVar12 = psVar68[9];
+    sVar13 = psVar68[10];
+    sVar14 = psVar68[0xb];
+    sVar15 = psVar68[0xc];
+    sVar16 = psVar68[0xd];
+    sVar17 = psVar68[0xe];
+    sVar18 = psVar68[0xf];
+    sVar19 = psVar68[0x10];
+    sVar20 = psVar68[0x11];
+    sVar21 = psVar68[0x12];
+    sVar22 = psVar68[0x13];
+    sVar23 = psVar68[0x14];
+    sVar24 = psVar68[0x15];
+    sVar25 = psVar68[0x16];
+    sVar26 = psVar68[0x17];
+    sVar27 = psVar68[0x18];
+    sVar28 = psVar68[0x19];
+    sVar29 = psVar68[0x1a];
+    sVar30 = psVar68[0x1b];
+    sVar31 = psVar68[0x1c];
+    sVar32 = psVar68[0x1d];
+    sVar33 = psVar68[0x1e];
+    sVar34 = psVar68[0x1f];
+    sVar35 = psVar68[0x20];
+    sVar36 = psVar68[0x21];
+    sVar37 = psVar68[0x22];
+    sVar38 = psVar68[0x23];
+    sVar39 = psVar68[0x24];
+    sVar40 = psVar68[0x25];
+    sVar41 = psVar68[0x26];
+    sVar42 = psVar68[0x27];
+    sVar43 = psVar68[0x28];
+    sVar44 = psVar68[0x29];
+    sVar45 = psVar68[0x2a];
+    sVar46 = psVar68[0x2b];
+    sVar47 = psVar68[0x2c];
+    sVar48 = psVar68[0x2d];
+    sVar49 = psVar68[0x2e];
+    sVar50 = psVar68[0x2f];
+    sVar51 = psVar68[0x30];
+    sVar52 = psVar68[0x31];
+    sVar53 = psVar68[0x32];
+    sVar54 = psVar68[0x33];
+    sVar55 = psVar68[0x34];
+    sVar56 = psVar68[0x35];
+    sVar57 = psVar68[0x36];
+    sVar58 = psVar68[0x37];
+    sVar59 = psVar68[0x38];
+    sVar60 = psVar68[0x39];
+    sVar61 = psVar68[0x3a];
+    sVar62 = psVar68[0x3b];
+    sVar63 = psVar68[0x3c];
+    sVar64 = psVar68[0x3d];
+    sVar65 = psVar68[0x3e];
+    sVar66 = psVar68[0x3f];
+    *pcVar70 = (0 < sVar3) * (sVar3 < 0x100) * (char)sVar3 - (0xff < sVar3);
+    pcVar70[1] = (0 < sVar4) * (sVar4 < 0x100) * (char)sVar4 - (0xff < sVar4);
+    pcVar70[2] = (0 < sVar5) * (sVar5 < 0x100) * (char)sVar5 - (0xff < sVar5);
+    pcVar70[3] = (0 < sVar6) * (sVar6 < 0x100) * (char)sVar6 - (0xff < sVar6);
+    pcVar70[4] = (0 < sVar7) * (sVar7 < 0x100) * (char)sVar7 - (0xff < sVar7);
+    pcVar70[5] = (0 < sVar8) * (sVar8 < 0x100) * (char)sVar8 - (0xff < sVar8);
+    pcVar70[6] = (0 < sVar9) * (sVar9 < 0x100) * (char)sVar9 - (0xff < sVar9);
+    pcVar70[7] = (0 < sVar10) * (sVar10 < 0x100) * (char)sVar10 - (0xff < sVar10);
+    pcVar1 = pcVar70 + iVar2;
+    *pcVar1 = (0 < sVar11) * (sVar11 < 0x100) * (char)sVar11 - (0xff < sVar11);
+    pcVar1[1] = (0 < sVar12) * (sVar12 < 0x100) * (char)sVar12 - (0xff < sVar12);
+    pcVar1[2] = (0 < sVar13) * (sVar13 < 0x100) * (char)sVar13 - (0xff < sVar13);
+    pcVar1[3] = (0 < sVar14) * (sVar14 < 0x100) * (char)sVar14 - (0xff < sVar14);
+    pcVar1[4] = (0 < sVar15) * (sVar15 < 0x100) * (char)sVar15 - (0xff < sVar15);
+    pcVar1[5] = (0 < sVar16) * (sVar16 < 0x100) * (char)sVar16 - (0xff < sVar16);
+    pcVar1[6] = (0 < sVar17) * (sVar17 < 0x100) * (char)sVar17 - (0xff < sVar17);
+    pcVar1[7] = (0 < sVar18) * (sVar18 < 0x100) * (char)sVar18 - (0xff < sVar18);
+    pcVar70 = pcVar70 + iVar69;
+    *pcVar70 = (0 < sVar19) * (sVar19 < 0x100) * (char)sVar19 - (0xff < sVar19);
+    pcVar70[1] = (0 < sVar20) * (sVar20 < 0x100) * (char)sVar20 - (0xff < sVar20);
+    pcVar70[2] = (0 < sVar21) * (sVar21 < 0x100) * (char)sVar21 - (0xff < sVar21);
+    pcVar70[3] = (0 < sVar22) * (sVar22 < 0x100) * (char)sVar22 - (0xff < sVar22);
+    pcVar70[4] = (0 < sVar23) * (sVar23 < 0x100) * (char)sVar23 - (0xff < sVar23);
+    pcVar70[5] = (0 < sVar24) * (sVar24 < 0x100) * (char)sVar24 - (0xff < sVar24);
+    pcVar70[6] = (0 < sVar25) * (sVar25 < 0x100) * (char)sVar25 - (0xff < sVar25);
+    pcVar70[7] = (0 < sVar26) * (sVar26 < 0x100) * (char)sVar26 - (0xff < sVar26);
+    pcVar1 = pcVar70 + iVar2;
+    *pcVar1 = (0 < sVar27) * (sVar27 < 0x100) * (char)sVar27 - (0xff < sVar27);
+    pcVar1[1] = (0 < sVar28) * (sVar28 < 0x100) * (char)sVar28 - (0xff < sVar28);
+    pcVar1[2] = (0 < sVar29) * (sVar29 < 0x100) * (char)sVar29 - (0xff < sVar29);
+    pcVar1[3] = (0 < sVar30) * (sVar30 < 0x100) * (char)sVar30 - (0xff < sVar30);
+    pcVar1[4] = (0 < sVar31) * (sVar31 < 0x100) * (char)sVar31 - (0xff < sVar31);
+    pcVar1[5] = (0 < sVar32) * (sVar32 < 0x100) * (char)sVar32 - (0xff < sVar32);
+    pcVar1[6] = (0 < sVar33) * (sVar33 < 0x100) * (char)sVar33 - (0xff < sVar33);
+    pcVar1[7] = (0 < sVar34) * (sVar34 < 0x100) * (char)sVar34 - (0xff < sVar34);
+    pcVar70 = pcVar70 + iVar69;
+    *pcVar70 = (0 < sVar35) * (sVar35 < 0x100) * (char)sVar35 - (0xff < sVar35);
+    pcVar70[1] = (0 < sVar36) * (sVar36 < 0x100) * (char)sVar36 - (0xff < sVar36);
+    pcVar70[2] = (0 < sVar37) * (sVar37 < 0x100) * (char)sVar37 - (0xff < sVar37);
+    pcVar70[3] = (0 < sVar38) * (sVar38 < 0x100) * (char)sVar38 - (0xff < sVar38);
+    pcVar70[4] = (0 < sVar39) * (sVar39 < 0x100) * (char)sVar39 - (0xff < sVar39);
+    pcVar70[5] = (0 < sVar40) * (sVar40 < 0x100) * (char)sVar40 - (0xff < sVar40);
+    pcVar70[6] = (0 < sVar41) * (sVar41 < 0x100) * (char)sVar41 - (0xff < sVar41);
+    pcVar70[7] = (0 < sVar42) * (sVar42 < 0x100) * (char)sVar42 - (0xff < sVar42);
+    pcVar1 = pcVar70 + iVar2;
+    *pcVar1 = (0 < sVar43) * (sVar43 < 0x100) * (char)sVar43 - (0xff < sVar43);
+    pcVar1[1] = (0 < sVar44) * (sVar44 < 0x100) * (char)sVar44 - (0xff < sVar44);
+    pcVar1[2] = (0 < sVar45) * (sVar45 < 0x100) * (char)sVar45 - (0xff < sVar45);
+    pcVar1[3] = (0 < sVar46) * (sVar46 < 0x100) * (char)sVar46 - (0xff < sVar46);
+    pcVar1[4] = (0 < sVar47) * (sVar47 < 0x100) * (char)sVar47 - (0xff < sVar47);
+    pcVar1[5] = (0 < sVar48) * (sVar48 < 0x100) * (char)sVar48 - (0xff < sVar48);
+    pcVar1[6] = (0 < sVar49) * (sVar49 < 0x100) * (char)sVar49 - (0xff < sVar49);
+    pcVar1[7] = (0 < sVar50) * (sVar50 < 0x100) * (char)sVar50 - (0xff < sVar50);
+    pcVar70 = pcVar70 + iVar69;
+    *pcVar70 = (0 < sVar51) * (sVar51 < 0x100) * (char)sVar51 - (0xff < sVar51);
+    pcVar70[1] = (0 < sVar52) * (sVar52 < 0x100) * (char)sVar52 - (0xff < sVar52);
+    pcVar70[2] = (0 < sVar53) * (sVar53 < 0x100) * (char)sVar53 - (0xff < sVar53);
+    pcVar70[3] = (0 < sVar54) * (sVar54 < 0x100) * (char)sVar54 - (0xff < sVar54);
+    pcVar70[4] = (0 < sVar55) * (sVar55 < 0x100) * (char)sVar55 - (0xff < sVar55);
+    pcVar70[5] = (0 < sVar56) * (sVar56 < 0x100) * (char)sVar56 - (0xff < sVar56);
+    pcVar70[6] = (0 < sVar57) * (sVar57 < 0x100) * (char)sVar57 - (0xff < sVar57);
+    pcVar70[7] = (0 < sVar58) * (sVar58 < 0x100) * (char)sVar58 - (0xff < sVar58);
+    pcVar70 = pcVar70 + iVar2;
+    *pcVar70 = (0 < sVar59) * (sVar59 < 0x100) * (char)sVar59 - (0xff < sVar59);
+    pcVar70[1] = (0 < sVar60) * (sVar60 < 0x100) * (char)sVar60 - (0xff < sVar60);
+    pcVar70[2] = (0 < sVar61) * (sVar61 < 0x100) * (char)sVar61 - (0xff < sVar61);
+    pcVar70[3] = (0 < sVar62) * (sVar62 < 0x100) * (char)sVar62 - (0xff < sVar62);
+    pcVar70[4] = (0 < sVar63) * (sVar63 < 0x100) * (char)sVar63 - (0xff < sVar63);
+    pcVar70[5] = (0 < sVar64) * (sVar64 < 0x100) * (char)sVar64 - (0xff < sVar64);
+    pcVar70[6] = (0 < sVar65) * (sVar65 < 0x100) * (char)sVar65 - (0xff < sVar65);
+    pcVar70[7] = (0 < sVar66) * (sVar66 < 0x100) * (char)sVar66 - (0xff < sVar66);
+    psVar68 = (short *)piVar67[1];
+    piVar67 = piVar67 + 3;
+  } while (psVar68 != (short *)0x0);
+  return;
+}
+

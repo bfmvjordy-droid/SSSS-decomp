@@ -1,0 +1,222 @@
+// rea decompile_all
+// name: FUN_0095a780
+// address: 0x95a780
+// body: available
+// range: 0x95a780-0x95ad69 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5966b7b8345282f8d1c8b18a4377e23f7043d09cc08b9d09df88bfed05e99068
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+undefined4 * FUN_0095a780(void)
+
+{
+  int iVar1;
+  undefined4 *in_EDX;
+  undefined4 *puVar2;
+  
+  *in_EDX = 0xa207a207;
+  in_EDX[1] = 0xa207a207;
+  in_EDX[2] = 0x92079207;
+  in_EDX[3] = 0x92079207;
+  in_EDX[4] = 0x8a078a07;
+  in_EDX[5] = 0x8a078a07;
+  in_EDX[6] = 0x86078607;
+  in_EDX[7] = 0x86078607;
+  in_EDX[8] = 0x61076107;
+  in_EDX[9] = 0x61076107;
+  in_EDX[10] = 0x51075107;
+  in_EDX[0xb] = 0x51075107;
+  in_EDX[0xc] = 0x49074907;
+  in_EDX[0xd] = 0x49074907;
+  in_EDX[0xe] = 0x45074507;
+  in_EDX[0xf] = 0x45074507;
+  in_EDX[0x10] = 0xff06ff06;
+  in_EDX[0x11] = 0xff06ff06;
+  in_EDX[0x12] = 0xff06ff06;
+  in_EDX[0x13] = 0xff06ff06;
+  in_EDX[0x14] = 0xc306c306;
+  in_EDX[0x15] = 0xc306c306;
+  in_EDX[0x16] = 0xc306c306;
+  in_EDX[0x17] = 0xc306c306;
+  in_EDX[0x18] = 0x24062406;
+  in_EDX[0x19] = 0x24062406;
+  in_EDX[0x1a] = 0x24062406;
+  in_EDX[0x1b] = 0x24062406;
+  in_EDX[0x1c] = 0x18061806;
+  in_EDX[0x1d] = 0x18061806;
+  in_EDX[0x1e] = 0x18061806;
+  in_EDX[0x1f] = 0x18061806;
+  in_EDX[0x20] = 0xbe05be05;
+  in_EDX[0x21] = 0xbe05be05;
+  in_EDX[0x22] = 0xbe05be05;
+  in_EDX[0x23] = 0xbe05be05;
+  in_EDX[0x24] = 0xbe05be05;
+  in_EDX[0x25] = 0xbe05be05;
+  in_EDX[0x26] = 0xbe05be05;
+  in_EDX[0x27] = 0xbe05be05;
+  in_EDX[0x28] = 0x82058205;
+  in_EDX[0x29] = 0x82058205;
+  in_EDX[0x2a] = 0x82058205;
+  in_EDX[0x2b] = 0x82058205;
+  in_EDX[0x2c] = 0x82058205;
+  in_EDX[0x2d] = 0x82058205;
+  in_EDX[0x2e] = 0x82058205;
+  in_EDX[0x2f] = 0x82058205;
+  in_EDX[0x30] = 0x7d057d05;
+  in_EDX[0x31] = 0x7d057d05;
+  in_EDX[0x32] = 0x7d057d05;
+  in_EDX[0x33] = 0x7d057d05;
+  in_EDX[0x34] = 0x7d057d05;
+  in_EDX[0x35] = 0x7d057d05;
+  in_EDX[0x36] = 0x7d057d05;
+  in_EDX[0x37] = 0x7d057d05;
+  in_EDX[0x38] = 0x41054105;
+  in_EDX[0x39] = 0x41054105;
+  in_EDX[0x3a] = 0x41054105;
+  in_EDX[0x3b] = 0x41054105;
+  in_EDX[0x3c] = 0x41054105;
+  in_EDX[0x3d] = 0x41054105;
+  in_EDX[0x3e] = 0x41054105;
+  in_EDX[0x3f] = 0x41054105;
+  in_EDX[0x40] = 0x38053805;
+  in_EDX[0x41] = 0x38053805;
+  in_EDX[0x42] = 0x38053805;
+  in_EDX[0x43] = 0x38053805;
+  in_EDX[0x44] = 0x38053805;
+  in_EDX[0x45] = 0x38053805;
+  in_EDX[0x46] = 0x38053805;
+  in_EDX[0x47] = 0x38053805;
+  in_EDX[0x48] = 0x34053405;
+  in_EDX[0x49] = 0x34053405;
+  in_EDX[0x4a] = 0x34053405;
+  in_EDX[0x4b] = 0x34053405;
+  in_EDX[0x4c] = 0x34053405;
+  in_EDX[0x4d] = 0x34053405;
+  in_EDX[0x4e] = 0x34053405;
+  in_EDX[0x4f] = 0x34053405;
+  in_EDX[0x50] = 0x2c052c05;
+  in_EDX[0x51] = 0x2c052c05;
+  in_EDX[0x52] = 0x2c052c05;
+  in_EDX[0x53] = 0x2c052c05;
+  in_EDX[0x54] = 0x2c052c05;
+  in_EDX[0x55] = 0x2c052c05;
+  in_EDX[0x56] = 0x2c052c05;
+  in_EDX[0x57] = 0x2c052c05;
+  in_EDX[0x58] = 0x1c051c05;
+  in_EDX[0x59] = 0x1c051c05;
+  in_EDX[0x5a] = 0x1c051c05;
+  in_EDX[0x5b] = 0x1c051c05;
+  in_EDX[0x5c] = 0x1c051c05;
+  in_EDX[0x5d] = 0x1c051c05;
+  in_EDX[0x5e] = 0x1c051c05;
+  in_EDX[0x5f] = 0x1c051c05;
+  in_EDX[0x60] = 0x28052805;
+  in_EDX[0x61] = 0x28052805;
+  in_EDX[0x62] = 0x28052805;
+  in_EDX[99] = 0x28052805;
+  in_EDX[100] = 0x28052805;
+  in_EDX[0x65] = 0x28052805;
+  in_EDX[0x66] = 0x28052805;
+  in_EDX[0x67] = 0x28052805;
+  in_EDX[0x68] = 0x14051405;
+  in_EDX[0x69] = 0x14051405;
+  in_EDX[0x6a] = 0x14051405;
+  in_EDX[0x6b] = 0x14051405;
+  in_EDX[0x6c] = 0x14051405;
+  in_EDX[0x6d] = 0x14051405;
+  in_EDX[0x6e] = 0x14051405;
+  in_EDX[0x6f] = 0x14051405;
+  in_EDX[0x70] = 0x30053005;
+  in_EDX[0x71] = 0x30053005;
+  in_EDX[0x72] = 0x30053005;
+  in_EDX[0x73] = 0x30053005;
+  in_EDX[0x74] = 0x30053005;
+  in_EDX[0x75] = 0x30053005;
+  in_EDX[0x76] = 0x30053005;
+  in_EDX[0x77] = 0x30053005;
+  in_EDX[0x78] = 0xc050c05;
+  in_EDX[0x79] = 0xc050c05;
+  in_EDX[0x7a] = 0xc050c05;
+  in_EDX[0x7b] = 0xc050c05;
+  in_EDX[0x7c] = 0xc050c05;
+  in_EDX[0x7d] = 0xc050c05;
+  in_EDX[0x7e] = 0xc050c05;
+  in_EDX[0x7f] = 0xc050c05;
+  in_EDX[0x80] = 0x20042004;
+  in_EDX[0x81] = 0x20042004;
+  in_EDX[0x82] = 0x20042004;
+  in_EDX[0x83] = 0x20042004;
+  in_EDX[0x84] = 0x20042004;
+  in_EDX[0x85] = 0x20042004;
+  in_EDX[0x86] = 0x20042004;
+  in_EDX[0x87] = 0x20042004;
+  in_EDX[0x88] = 0x20042004;
+  in_EDX[0x89] = 0x20042004;
+  in_EDX[0x8a] = 0x20042004;
+  in_EDX[0x8b] = 0x20042004;
+  in_EDX[0x8c] = 0x20042004;
+  in_EDX[0x8d] = 0x20042004;
+  in_EDX[0x8e] = 0x20042004;
+  in_EDX[0x8f] = 0x20042004;
+  in_EDX[0x90] = 0x10041004;
+  in_EDX[0x91] = 0x10041004;
+  in_EDX[0x92] = 0x10041004;
+  in_EDX[0x93] = 0x10041004;
+  in_EDX[0x94] = 0x10041004;
+  in_EDX[0x95] = 0x10041004;
+  in_EDX[0x96] = 0x10041004;
+  in_EDX[0x97] = 0x10041004;
+  in_EDX[0x98] = 0x10041004;
+  in_EDX[0x99] = 0x10041004;
+  in_EDX[0x9a] = 0x10041004;
+  in_EDX[0x9b] = 0x10041004;
+  in_EDX[0x9c] = 0x10041004;
+  in_EDX[0x9d] = 0x10041004;
+  in_EDX[0x9e] = 0x10041004;
+  in_EDX[0x9f] = 0x10041004;
+  in_EDX[0xa0] = 0x8040804;
+  in_EDX[0xa1] = 0x8040804;
+  in_EDX[0xa2] = 0x8040804;
+  in_EDX[0xa3] = 0x8040804;
+  in_EDX[0xa4] = 0x8040804;
+  in_EDX[0xa5] = 0x8040804;
+  in_EDX[0xa6] = 0x8040804;
+  in_EDX[0xa7] = 0x8040804;
+  in_EDX[0xa8] = 0x8040804;
+  in_EDX[0xa9] = 0x8040804;
+  in_EDX[0xaa] = 0x8040804;
+  in_EDX[0xab] = 0x8040804;
+  in_EDX[0xac] = 0x8040804;
+  in_EDX[0xad] = 0x8040804;
+  in_EDX[0xae] = 0x8040804;
+  in_EDX[0xaf] = 0x8040804;
+  in_EDX[0xb0] = 0x4040404;
+  in_EDX[0xb1] = 0x4040404;
+  in_EDX[0xb2] = 0x4040404;
+  in_EDX[0xb3] = 0x4040404;
+  in_EDX[0xb4] = 0x4040404;
+  in_EDX[0xb5] = 0x4040404;
+  in_EDX[0xb6] = 0x4040404;
+  in_EDX[0xb7] = 0x4040404;
+  in_EDX[0xb8] = 0x4040404;
+  in_EDX[0xb9] = 0x4040404;
+  in_EDX[0xba] = 0x4040404;
+  in_EDX[0xbb] = 0x4040404;
+  in_EDX[0xbc] = 0x4040404;
+  in_EDX[0xbd] = 0x4040404;
+  in_EDX[0xbe] = 0x4040404;
+  in_EDX[0xbf] = 0x4040404;
+  puVar2 = in_EDX + 0xc0;
+  for (iVar1 = 0x20; iVar1 != 0; iVar1 = iVar1 + -1) {
+    *puVar2 = 0x3c033c03;
+    puVar2 = puVar2 + 1;
+  }
+  return in_EDX + 0xe0;
+}
+

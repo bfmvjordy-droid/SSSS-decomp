@@ -1,0 +1,151 @@
+// rea decompile_all
+// name: thunk_FUN_0095b0a0
+// address: 0x95b3a0
+// body: available
+// range: 0x95b3a0-0x95b3a4 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5966b7b8345282f8d1c8b18a4377e23f7043d09cc08b9d09df88bfed05e99068
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void thunk_FUN_0095b0a0(void)
+
+{
+  _DAT_02299b30 = 0;
+  _DAT_02299b34 = 0;
+  _DAT_02299b38 = 0;
+  _DAT_02299b3c = 0;
+  _DAT_02299b40 = 0x64040;
+  _DAT_02299b44 = 0x64040;
+  _DAT_02299b48 = 0x64040;
+  _DAT_02299b4c = 0x64040;
+  _DAT_02299b50 = 0x80202;
+  _DAT_02299b54 = 0x80202;
+  _DAT_02299b58 = 0x80109;
+  _DAT_02299b5c = 0x80109;
+  _DAT_02299b60 = 0x80400;
+  _DAT_02299b64 = 0x80400;
+  _DAT_02299b68 = 0x80108;
+  _DAT_02299b6c = 0x80108;
+  _DAT_02299b70 = 0x70107;
+  _DAT_02299b74 = 0x70107;
+  _DAT_02299b78 = 0x70107;
+  _DAT_02299b7c = 0x70107;
+  _DAT_02299b80 = 0x70106;
+  _DAT_02299b84 = 0x70106;
+  _DAT_02299b88 = 0x70106;
+  _DAT_02299b8c = 0x70106;
+  _DAT_02299b90 = 0x70201;
+  _DAT_02299b94 = 0x70201;
+  _DAT_02299b98 = 0x70201;
+  _DAT_02299b9c = 0x70201;
+  _DAT_02299ba0 = 0x70105;
+  _DAT_02299ba4 = 0x70105;
+  _DAT_02299ba8 = 0x70105;
+  _DAT_02299bac = 0x70105;
+  _DAT_02299bd0 = 0x60300;
+  _DAT_02299bd4 = 0x60300;
+  _DAT_02299bd8 = 0x60300;
+  _DAT_02299bdc = 0x60300;
+  _DAT_02299be0 = 0x60300;
+  _DAT_02299be4 = 0x60300;
+  _DAT_02299be8 = 0x60300;
+  _DAT_02299bec = 0x60300;
+  _DAT_02299bf0 = 0x60104;
+  _DAT_02299bf4 = 0x60104;
+  _DAT_02299bf8 = 0x60104;
+  _DAT_02299bfc = 0x60104;
+  _DAT_02299c00 = 0x60104;
+  _DAT_02299c04 = 0x60104;
+  _DAT_02299c08 = 0x60104;
+  _DAT_02299c0c = 0x60104;
+  _DAT_02299c10 = 0x60103;
+  _DAT_02299c14 = 0x60103;
+  _DAT_02299c18 = 0x60103;
+  _DAT_02299c1c = 0x60103;
+  _DAT_02299c20 = 0x60103;
+  _DAT_02299c24 = 0x60103;
+  _DAT_02299c28 = 0x60103;
+  _DAT_02299c2c = 0x60103;
+  _DAT_02299bb0 = 0x9010d;
+  _DAT_02299bb4 = 0x90600;
+  _DAT_02299bb8 = 0x9010c;
+  _DAT_02299bbc = 0x9010b;
+  _DAT_02299bc0 = 0x90203;
+  _DAT_02299bc4 = 0x90301;
+  _DAT_02299bc8 = 0x90500;
+  _DAT_02299bcc = 0x9010a;
+  _DAT_02299c30 = 0x50200;
+  _DAT_02299c34 = 0x50200;
+  _DAT_02299c38 = 0x50200;
+  _DAT_02299c3c = 0x50200;
+  _DAT_02299c40 = 0x50200;
+  _DAT_02299c44 = 0x50200;
+  _DAT_02299c48 = 0x50200;
+  _DAT_02299c4c = 0x50200;
+  _DAT_02299c50 = 0x50200;
+  _DAT_02299c54 = 0x50200;
+  _DAT_02299c58 = 0x50200;
+  _DAT_02299c5c = 0x50200;
+  _DAT_02299c60 = 0x50200;
+  _DAT_02299c64 = 0x50200;
+  _DAT_02299c68 = 0x50200;
+  _DAT_02299c6c = 0x50200;
+  _DAT_02299c70 = 0x50102;
+  _DAT_02299c74 = 0x50102;
+  _DAT_02299c78 = 0x50102;
+  _DAT_02299c7c = 0x50102;
+  _DAT_02299c80 = 0x50102;
+  _DAT_02299c84 = 0x50102;
+  _DAT_02299c88 = 0x50102;
+  _DAT_02299c8c = 0x50102;
+  _DAT_02299c90 = 0x50102;
+  _DAT_02299c94 = 0x50102;
+  _DAT_02299c98 = 0x50102;
+  _DAT_02299c9c = 0x50102;
+  _DAT_02299ca0 = 0x50102;
+  _DAT_02299ca4 = 0x50102;
+  _DAT_02299ca8 = 0x50102;
+  _DAT_02299cac = 0x50102;
+  _DAT_02299cb0 = 0x40101;
+  _DAT_02299cb4 = 0x40101;
+  _DAT_02299cb8 = 0x40101;
+  _DAT_02299cbc = 0x40101;
+  _DAT_02299cc0 = 0x40101;
+  _DAT_02299cc4 = 0x40101;
+  _DAT_02299cc8 = 0x40101;
+  _DAT_02299ccc = 0x40101;
+  _DAT_02299cd0 = 0x40101;
+  _DAT_02299cd4 = 0x40101;
+  _DAT_02299cd8 = 0x40101;
+  _DAT_02299cdc = 0x40101;
+  _DAT_02299ce0 = 0x40101;
+  _DAT_02299ce4 = 0x40101;
+  _DAT_02299ce8 = 0x40101;
+  _DAT_02299cec = 0x40101;
+  _DAT_02299cf0 = 0x40101;
+  _DAT_02299cf4 = 0x40101;
+  _DAT_02299cf8 = 0x40101;
+  _DAT_02299cfc = 0x40101;
+  _DAT_02299d00 = 0x40101;
+  _DAT_02299d04 = 0x40101;
+  _DAT_02299d08 = 0x40101;
+  _DAT_02299d0c = 0x40101;
+  _DAT_02299d10 = 0x40101;
+  _DAT_02299d14 = 0x40101;
+  _DAT_02299d18 = 0x40101;
+  _DAT_02299d1c = 0x40101;
+  _DAT_02299d20 = 0x40101;
+  _DAT_02299d24 = 0x40101;
+  _DAT_02299d28 = 0x40101;
+  _DAT_02299d2c = 0x40101;
+  return;
+}
+

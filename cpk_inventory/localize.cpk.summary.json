@@ -1,0 +1,79 @@
+{
+  "source": "C:\\Games\\Saint Seiya Soldiers Soul\\localize.cpk",
+  "source_bytes": "5287539936",
+  "sha256_note": "no calculado (lectura de 5 GB; se puede pedir por separado)",
+  "header": {
+    "table_size": 680,
+    "table_name": "CpkHeader",
+    "columns": [
+      "UpdateDateTime (flags=0x1010110)",
+      "FileSize (flags=0x10110)",
+      "ContentOffset (flags=0x1010110)",
+      "ContentSize (flags=0x1010110)",
+      "TocOffset (flags=0x1010110)",
+      "TocSize (flags=0x1010110)",
+      "TocCrc (flags=0x10100)",
+      "EtocOffset (flags=0x10110)",
+      "EtocSize (flags=0x10110)",
+      "ItocOffset (flags=0x1010110)",
+      "ItocSize (flags=0x1010110)",
+      "ItocCrc (flags=0x10100)",
+      "GtocOffset (flags=0x10110)",
+      "GtocSize (flags=0x10110)",
+      "GtocCrc (flags=0x10100)",
+      "EnabledPackedSize (flags=0x1010110)",
+      "EnabledDataSize (flags=0x1010110)",
+      "TotalDataSize (flags=0x10110)",
+      "Tocs (flags=0x10100)",
+      "Files (flags=0x1010100)",
+      "Groups (flags=0x1010100)",
+      "Attrs (flags=0x1010100)",
+      "TotalFiles (flags=0x10100)",
+      "Directories (flags=0x10100)",
+      "Updates (flags=0x10100)",
+      "Version (flags=0x1010010)",
+      "Revision (flags=0x1010010)",
+      "Align (flags=0x1010010)",
+      "Sorted (flags=0x1010010)",
+      "EID (flags=0x1010010)",
+      "CpkMode (flags=0x1010100)",
+      "Tvers (flags=0x1011010)",
+      "Comment (flags=0x11010)",
+      "Codec (flags=0x1010100)",
+      "DpkItoc (flags=0x1010100)"
+    ],
+    "TocOffset": "2048",
+    "TocSize": "127768",
+    "ContentOffset": "161792",
+    "ContentSize": "5287378944",
+    "Sorted": "1",
+    "add_offset": "2048"
+  },
+  "toc": {
+    "table_name": "CpkTocInfo",
+    "columns": [
+      "DirName",
+      "FileName",
+      "FileSize",
+      "ExtractSize",
+      "FileOffset",
+      "ID",
+      "UserString"
+    ],
+    "num_files": 3595
+  },
+  "totals": {
+    "stored_bytes": "5283608170",
+    "extract_bytes": "5283608170"
+  },
+  "counts_by_extension": {
+    ".acb": 1698,
+    ".awb": 1161,
+    ".acf": 2,
+    ".ems": 108,
+    ".emb": 626
+  },
+  "counts_by_top_directory": {
+    "resource": 3595
+  }
+}
